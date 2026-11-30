@@ -1,0 +1,220 @@
+skill,postings,cluster,degree,betweenness,eigenvector
+Machine Learning,1838,3,0.688,0.818,0.441
+python,1476,3,0.683,0.265,0.398
+sql,999,4,0.716,0.202,0.334
+data visualization,655,4,0.619,0.075,0.237
+r,561,4,0.587,0.0,0.205
+data mining,410,4,0.592,0.0,0.168
+spark,384,2,0.56,0.009,0.161
+tableau,377,4,0.56,0.0,0.157
+cloud computing,357,1,0.601,0.0,0.148
+data engineering,412,1,0.596,0.009,0.147
+aws,401,3,0.523,0.0,0.138
+hadoop,292,2,0.482,0.0,0.133
+java,360,3,0.482,0.009,0.13
+data warehousing,295,1,0.482,0.0,0.114
+statistics,407,4,0.408,0.008,0.114
+data analytics,367,1,0.528,0.0,0.112
+data modeling,320,1,0.532,0.0,0.106
+big data,249,1,0.417,0.0,0.106
+azure,246,3,0.427,0.0,0.102
+data governance,269,1,0.482,0.009,0.101
+NLP,383,3,0.427,0.009,0.097
+TensorFlow,369,3,0.303,0.0,0.087
+Artificial Intelligence,743,1,0.555,0.037,0.087
+nosql,174,2,0.39,0.0,0.083
+PyTorch,359,3,0.261,0.0,0.08
+business intelligence,272,1,0.472,0.0,0.079
+Deep Learning,373,3,0.33,0.008,0.077
+data integration,204,1,0.372,0.0,0.076
+statistical analysis,219,4,0.271,0.0,0.074
+power bi,209,4,0.339,0.0,0.074
+scala,191,2,0.326,0.0,0.073
+data security,175,1,0.367,0.0,0.071
+data pipelines,202,1,0.339,0.0,0.07
+agile,173,2,0.294,0.0,0.064
+data quality,169,1,0.307,0.0,0.064
+snowflake,156,2,0.289,0.0,0.059
+git,169,3,0.303,0.0,0.058
+hive,126,2,0.294,0.0,0.057
+etl,144,1,0.229,0.0,0.056
+kubernetes,192,3,0.298,0.0,0.053
+data management,230,1,0.349,0.0,0.052
+docker,182,3,0.252,0.0,0.049
+gcp,136,3,0.234,0.0,0.047
+devops,151,3,0.289,0.0,0.047
+software engineering,181,3,0.252,0.0,0.046
+kafka,111,2,0.261,0.0,0.045
+scikit-learn,154,3,0.211,0.0,0.044
+software development,190,3,0.339,0.0,0.043
+data architecture,164,1,0.28,0.0,0.043
+analytical skills,159,1,0.266,0.0,0.043
+pandas,125,3,0.183,0.0,0.043
+c++,173,3,0.188,0.0,0.042
+mathematics,152,4,0.161,0.0,0.041
+statistical modeling,131,4,0.124,0.0,0.04
+sas,126,4,0.188,0.0,0.039
+scrum,80,2,0.234,0.0,0.038
+numpy,105,3,0.179,0.0,0.037
+Computer Vision,149,3,0.188,0.0,0.037
+project management,219,1,0.257,0.0,0.036
+powerbi,91,1,0.183,0.0,0.036
+algorithms,133,3,0.193,0.0,0.035
+Predictive Modeling,163,4,0.165,0.0,0.034
+agile development,90,1,0.193,0.0,0.034
+critical thinking,98,1,0.202,0.0,0.033
+linux,106,3,0.174,0.0,0.033
+data privacy,81,1,0.193,0.0,0.032
+data transformation,78,1,0.165,0.0,0.031
+predictive analytics,89,4,0.133,0.0,0.031
+databricks,127,1,0.206,0.0,0.031
+engineering,122,4,0.147,0.0,0.031
+analytics,116,1,0.174,0.0,0.029
+mysql,69,2,0.174,0.0,0.029
+cassandra,59,2,0.188,0.0,0.027
+Keras,87,3,0.138,0.0,0.026
+mongodb,62,2,0.193,0.0,0.026
+airflow,81,2,0.124,0.0,0.025
+pyspark,87,3,0.138,0.0,0.025
+matlab,91,3,0.096,0.0,0.025
+programming,76,4,0.128,0.0,0.025
+data processing,64,1,0.156,0.0,0.024
+data cleaning,64,4,0.142,0.0,0.024
+relational databases,67,4,0.124,0.0,0.023
+jira,80,2,0.197,0.0,0.023
+kanban,46,2,0.188,0.0,0.022
+redshift,62,2,0.147,0.0,0.022
+apache spark,74,3,0.106,0.0,0.021
+javascript,68,3,0.106,0.0,0.021
+optimization,94,4,0.115,0.0,0.02
+reporting,87,1,0.147,0.0,0.019
+confluence,49,2,0.161,0.0,0.019
+master's degree,73,4,0.119,0.0,0.019
+ci/cd,78,3,0.138,0.0,0.019
+problemsolving skills,86,1,0.115,0.0,0.019
+regression,59,4,0.087,0.0,0.019
+google cloud platform,54,3,0.119,0.0,0.019
+forecasting,60,4,0.087,0.0,0.019
+distributed systems,70,3,0.133,0.0,0.018
+pig,33,2,0.138,0.0,0.017
+economics,54,4,0.073,0.0,0.017
+a/b testing,51,4,0.069,0.0,0.017
+data ethics,40,1,0.115,0.0,0.017
+analytical thinking,51,1,0.124,0.0,0.017
+business analysis,46,1,0.11,0.0,0.017
+data wrangling,48,4,0.073,0.0,0.016
+clustering,67,4,0.096,0.0,0.016
+MLOps,105,3,0.138,0.0,0.016
+jenkins,44,3,0.115,0.0,0.015
+excel,71,4,0.11,0.0,0.015
+emr,43,2,0.106,0.0,0.015
+data structures,85,3,0.161,0.0,0.015
+google cloud,44,3,0.087,0.0,0.015
+bachelor's degree,132,4,0.183,0.0,0.015
+Reinforcement Learning,63,3,0.096,0.0,0.015
+classification,48,4,0.083,0.0,0.014
+data interpretation,58,4,0.083,0.0,0.014
+datadriven decision making,42,4,0.069,0.0,0.014
+matplotlib,40,3,0.083,0.0,0.014
+modeling,52,4,0.055,0.0,0.014
+research,95,4,0.092,0.0,0.014
+data manipulation,63,4,0.069,0.0,0.013
+oracle,48,1,0.115,0.0,0.013
+data lakes,61,1,0.142,0.0,0.013
+looker,38,4,0.064,0.0,0.013
+data lake,42,1,0.115,0.0,0.012
+hypothesis testing,40,4,0.041,0.0,0.012
+hbase,33,2,0.11,0.0,0.012
+data extraction,49,4,0.073,0.0,0.012
+databases,51,4,0.087,0.0,0.012
+supervised learning,46,3,0.06,0.0,0.012
+dashboards,37,4,0.069,0.0,0.012
+adaptability,53,4,0.092,0.0,0.012
+unsupervised learning,46,3,0.06,0.0,0.012
+business acumen,52,4,0.06,0.0,0.011
+big data technologies,37,2,0.064,0.0,0.011
+presentation skills,86,4,0.101,0.0,0.011
+model deployment,48,3,0.06,0.0,0.011
+bigquery,39,4,0.05,0.0,0.011
+unix,42,3,0.06,0.0,0.011
+github,52,3,0.11,0.0,0.011
+rdbms,36,2,0.073,0.0,0.01
+risk management,56,1,0.069,0.0,0.01
+data warehouse,43,1,0.069,0.0,0.01
+experimentation,40,4,0.028,0.0,0.01
+product management,52,1,0.06,0.0,0.01
+programming languages,43,3,0.06,0.0,0.01
+sql server,41,1,0.096,0.0,0.01
+microservices,46,3,0.055,0.0,0.01
+innovation,61,1,0.119,0.0,0.01
+nosql databases,33,4,0.064,0.0,0.01
+mentoring,78,1,0.064,0.0,0.01
+operations research,34,4,0.05,0.0,0.01
+c/c++,46,3,0.041,0.0,0.01
+physics,51,3,0.046,0.0,0.01
+c#,38,3,0.041,0.0,0.009
+business analytics,37,4,0.064,0.0,0.009
+advanced analytics,59,4,0.078,0.0,0.009
+data preprocessing,44,3,0.046,0.0,0.009
+Generative AI,182,3,0.115,0.0,0.009
+time management,59,4,0.096,0.0,0.009
+microsoft azure,44,2,0.073,0.0,0.009
+cloud technologies,38,3,0.037,0.0,0.009
+data collection,55,4,0.083,0.0,0.009
+data modelling,31,1,0.078,0.0,0.009
+statistical techniques,33,4,0.032,0.0,0.009
+simulation,37,4,0.037,0.0,0.009
+data reporting,39,4,0.083,0.0,0.008
+azure data factory,30,1,0.055,0.0,0.008
+microsoft office suite,31,4,0.06,0.0,0.008
+applied mathematics,43,3,0.032,0.0,0.008
+bioinformatics,43,3,0.037,0.0,0.008
+data cleansing,42,1,0.083,0.0,0.008
+data migration,38,1,0.087,0.0,0.008
+data validation,32,4,0.06,0.0,0.008
+cloud platforms,35,3,0.046,0.0,0.008
+version control,35,3,0.032,0.0,0.007
+feature engineering,44,3,0.055,0.0,0.007
+statistical methods,38,4,0.028,0.0,0.007
+algorithm development,35,3,0.046,0.0,0.007
+s3,47,2,0.073,0.0,0.007
+phd,31,4,0.041,0.0,0.007
+postgresql,40,3,0.069,0.0,0.007
+data integrity,47,1,0.073,0.0,0.007
+mlflow,34,3,0.05,0.0,0.007
+automation,52,1,0.069,0.0,0.007
+dbt,31,1,0.05,0.0,0.007
+azure devops,30,3,0.037,0.0,0.006
+creativity,33,4,0.041,0.0,0.006
+data strategy,31,1,0.064,0.0,0.006
+agile methodologies,32,3,0.018,0.0,0.006
+robotics,43,3,0.041,0.0,0.006
+terraform,40,3,0.064,0.0,0.006
+time series analysis,34,4,0.041,0.0,0.006
+documentation,62,1,0.087,0.0,0.006
+distributed computing,55,3,0.083,0.0,0.006
+data storage,45,1,0.078,0.0,0.005
+signal processing,30,3,0.023,0.0,0.005
+testing,51,3,0.046,0.0,0.005
+data ingestion,37,1,0.064,0.0,0.005
+team leadership,46,1,0.023,0.0,0.005
+troubleshooting,53,3,0.041,0.0,0.005
+product development,37,3,0.018,0.0,0.004
+database design,31,1,0.037,0.0,0.004
+security,50,1,0.055,0.0,0.004
+sagemaker,33,3,0.018,0.0,0.004
+presentation,36,4,0.032,0.0,0.004
+teaching,30,4,0.028,0.0,0.004
+crossfunctional collaboration,40,4,0.041,0.0,0.003
+deployment,36,3,0.023,0.0,0.003
+apis,32,4,0.023,0.0,0.003
+stakeholder management,37,4,0.023,0.0,0.003
+model development,31,3,0.014,0.0,0.003
+organizational skills,33,4,0.028,0.0,0.003
+cuda,30,3,0.023,0.0,0.003
+finance,31,4,0.028,0.0,0.003
+visualization,40,4,0.023,0.0,0.003
+interpersonal skills,58,1,0.046,0.0,0.002
+consulting,30,4,0.014,0.0,0.001
+electrical engineering,30,3,0.014,0.0,0.001
+scalability,32,3,0.005,0.0,0.0
